@@ -1,0 +1,11 @@
+@font-face{font-family:Grandstander;src:url(Grandstander-Black.ttf);font-weight:900;font-display:swap}
+@font-face{font-family:Nunito;src:url(Nunito-Bold.ttf);font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f2ee;color:#5c3e2c;font:700 17px/1.6 Nunito,system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:32px 20px 64px}
+header{display:flex;align-items:center;gap:20px;margin-bottom:28px}
+header img{width:96px;height:auto}
+h1,h2,h3{font-family:Grandstander,Nunito,sans-serif;font-weight:900;line-height:1.2}
+h1{font-size:40px;margin:0}h1 span{color:#a35cc4}h2{font-size:26px;margin:40px 0 8px}h3{font-size:19px;margin:24px 0 4px}
+p{margin:0 0 12px}a{color:#8a3fb0}a:focus-visible{outline:3px solid #8a3fb0;outline-offset:3px}
+.sub{margin:4px 0 0}hr{border:0;border-top:2px solid #dccdbe;margin:48px 0 0}
